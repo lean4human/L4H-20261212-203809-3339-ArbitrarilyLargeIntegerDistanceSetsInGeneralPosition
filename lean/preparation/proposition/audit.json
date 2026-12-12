@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Size four is included. The universal statement also applies at eight and every larger size. If sizes below four are included, subsets of a four-point witness handle them.",
+      "clause": "size-domain",
+      "conclusion": "Each size satisfying the inequality requires its own existence statement.",
+      "definitions": "Integers at least four correspond exactly to natural numbers at least four.",
+      "dependencies": "This clause uses natural-number order and implication.",
+      "hypotheses": "The antecedent is the inclusive inequality four less than or equal to n.",
+      "nonvacuity": "The antecedent holds at four and at arbitrarily large natural numbers.",
+      "quantifiers": "The target quantifies universally over natural numbers and introduces a size hypothesis for each one.",
+      "scope_and_credit": "Erdős’s 1987 question quantifies over any n. Bloom and Formal Conjectures record the equivalent starting point of four.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Configurations may lie anywhere in the plane. The real coordinate domain includes irrational coordinates.",
+      "clause": "plane-and-existence",
+      "conclusion": "A single set of real planar points witnesses every conjunct for the chosen size.",
+      "definitions": "EuclideanSpace over the reals on Fin 2 is the real plane with its Euclidean metric.",
+      "dependencies": "The pinned Formal Conjectures notation for the real plane expands to precisely this Mathlib type.",
+      "hypotheses": "The ambient space is fixed. The size bound is the only premise before choosing a set.",
+      "nonvacuity": "The two-dimensional ambient space supports ordinary affine lines and Euclidean circles, so both incidence tests have their intended meaning.",
+      "quantifiers": "The set witness is existential and occurs inside the quantifier over size.",
+      "scope_and_credit": "The finite planar existence question appears in Erdős’s 1983 and 1987 writings. A containing square is an additional premise only in the Greenfeld, Iliopoulou and Peluse estimate.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A seven-point witness yields witnesses of sizes four through six by taking subsets. A failure at any size excludes every larger size because a larger witness would contain a subset of the failed size.",
+      "clause": "exact-cardinality",
+      "conclusion": "The witness contains exactly the prescribed number of points.",
+      "definitions": "On a finite set, ncard counts distinct elements.",
+      "dependencies": "The equivalence with unbounded attainable sizes uses both finite subset selection and inheritance of the three remaining conjuncts.",
+      "hypotheses": "The conjunct S.Finite explicitly ensures that the cardinality is that of a finite set.",
+      "nonvacuity": "Every witness has at least four distinct elements. The empty set and smaller sets fail the size condition.",
+      "quantifiers": "For each admissible n, the same existential witness must be finite and have natural cardinality n.",
+      "scope_and_credit": "Erdős asks for n points. Kreisel and Kurz verify size seven. Anning and Erdős rule out infinite noncollinear examples, leaving the finite size question open.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At size four all four triples are tested. A line containing more than three points would contain a forbidden three-element subset.",
+      "clause": "no-collinear-triple",
+      "conclusion": "Each three-element subset is noncollinear.",
+      "definitions": "Mathlib’s Collinear predicate means that the real vector span of differences has dimension at most one. For three distinct planar points this means lying on an affine line.",
+      "dependencies": "The fixed upstream NonTrilinear is a Triplewise test on pairwise distinct points. Each triple of such points gives a three-element set, and each such set can be enumerated by a distinct triple.",
+      "hypotheses": "The tested set is a subset of the finite witness and has natural cardinality three.",
+      "nonvacuity": "Every admissible witness supplies three-element subsets. The published seven-point example has 35 such subsets.",
+      "quantifiers": "The clause ranges over every subset of the witness and applies to each subset with exactly three elements.",
+      "scope_and_credit": "Erdős explicitly excludes three points on a line. Both published bounds concern configurations that satisfy this restriction, either directly or through the implication to the weaker Ascher, Braune and Turchet conditions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At size four the entire witness is tested. A circle with more than four points would contain a forbidden four-element subset.",
+      "clause": "no-concyclic-quadruple",
+      "conclusion": "Each four-element subset fails to lie on a common circle.",
+      "definitions": "Cospherical means that all points have the same distance from a center in the plane. Four distinct points force a positive radius, giving an ordinary circle.",
+      "dependencies": "The two nested implications are equivalent to the single upstream implication with both premises conjoined. Both declarations use Mathlib’s Cospherical predicate in dimension two.",
+      "hypotheses": "The tested set is a subset of the finite witness and has natural cardinality four.",
+      "nonvacuity": "Every admissible witness has at least one four-element subset. The published seven-point example has 35 such subsets.",
+      "quantifiers": "The clause ranges over every subset of the witness and applies to each subset with exactly four elements.",
+      "scope_and_credit": "Erdős explicitly excludes four points on a circle. For n at least seven, the two fixed incidence restrictions imply the Ascher, Braune and Turchet restrictions on subsets of sizes n minus four and n minus three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At size four there are six unordered pairs. Symmetry covers both orderings of a pair. Self-distances are zero.",
+      "clause": "integer-euclidean-distance",
+      "conclusion": "Each tested Euclidean distance has an integer witness, which is positive because the points are distinct.",
+      "definitions": "Mathlib’s dist is Euclidean on the chosen type. Equality to an integer cast into the reals gives precisely an integral distance.",
+      "dependencies": "Unfolding membership in the range of Int.cast gives an integer witness. Equality symmetry reconciles the two orientations of the equality.",
+      "hypotheses": "Both points belong to the witness and are distinct. There is no premise of distinct distances across different pairs.",
+      "nonvacuity": "The first published heptagon gives 21 distinct unordered pairs, and every distance in its matrix is a positive integer.",
+      "quantifiers": "Every pair of distinct elements is tested. The integer may depend on the pair.",
+      "scope_and_credit": "The frozen formulation requires integer Euclidean distances. In the finite rational-distance formulation, a common positive denominator scales all distances to integers and preserves both incidence restrictions.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "715e98070fd3fab4872ef185d9a8df4fcb233b8b77ff1a4f092ae4b23ab4a4be",
+  "repository": "lean4human/L4H-20261212-203809-3339-ArbitrarilyLargeIntegerDistanceSetsInGeneralPosition",
+  "reviewer_operation": "site-review-svNjcX3SQ2R_IsfildPD823gjIfQx8XDOi7NeGddptM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Printed page 43 of Erdős’s 1983 paper asks whether one can find n points in general position with all distances integral. Section 6 on printed page 172 of the 1987 paper asks for any n, specifies both incidence restrictions, and says the origin was untraceable to the author. The 1975 six-point passage and the 1983 five-point credit document the history. The 1987 text credits J. Lagrange with six. Bloom’s E213 and the fixed Formal Conjectures declaration start at four. Exact-size existence and unbounded attainable sizes are equivalent because acceptable sets stay acceptable under taking subsets. Kreisel and Kurz’s Section 2 records two seven-point examples. The fixed Doolan declaration concludes Erdos213For 7. Palomar version 1 identifies the configuration as the first published example, of diameter 22,270. Anning and Erdős prove that an infinite planar integer-distance set lies on a line. That theorem excludes one infinite witness and leaves open the possibility of arbitrarily large finite witnesses. Ascher, Braune and Turchet’s Theorem 1.1 gives a uniform upper bound under Lang’s conjecture. For seven points their general position conditions coincide with E213, and for larger sets E213 implies their weaker conditions. Integer distances are rational, so the theorem applies to sufficiently large E213 configurations under that hypothesis. Greenfeld, Iliopoulou and Peluse’s Corollary 1.3 gives an unconditional polylogarithmic bound in the containing square parameter. Revision 3 records the bounds as partial results and assigns the unrestricted question the open-question classification. The nine inline formula occurrences in the English and Chinese statements and assumptions match the frozen manuscript and render with KaTeX 0.19.1.",
+  "source_digest": "baf459b0c373add37a1177432fa66ad72abaaf4970ed57bf16f765972b01e74a",
+  "target_id": "proposition"
+}
