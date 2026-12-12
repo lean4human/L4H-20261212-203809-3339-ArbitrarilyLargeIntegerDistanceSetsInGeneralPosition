@@ -24,6 +24,30 @@
           "value": "这个命题精确检验满足条件的点数能否任意大。证明给出每个有限规模的存在性，否证则给出与点集无关的一致上界。"
         }
       },
+      "review": {
+        "boundary_cases": "Four is the first explicit case. Taking subsets of a four-point configuration fills in sizes zero through three if included. The verified seven-point example covers sizes four through seven. The first size outside that construction is eight. The incidence and distance conditions pass to subsets, so a missing size would bound all attainable sizes.",
+        "correspondence": {
+          "conclusion": "For each admissible size there exists a configuration with exactly that many points. All three geometric and metric requirements are imposed on the same set.",
+          "correspondence": "The frozen target expands the pinned nontrilinearity predicate into a test on all three-element subsets. The four-element subset test retains the same cospherical predicate. An integer-cast witness expresses the upstream range condition.",
+          "definitions": "The ambient space is the Euclidean real plane. General position forbids collinear triples and concyclic quadruples. Integral distance means that the real Euclidean distance belongs to the image of the integers.",
+          "hypotheses": "The size parameter is a natural number at least four. The witness is finite and satisfies both general position conditions and pairwise integrality.",
+          "reviewer": "site-review-svNjcX3SQ2R_IsfildPD823gjIfQx8XDOi7NeGddptM",
+          "scope": "The size may vary without a common containing square. The seven-point result and the diameter-dependent estimates give partial information. The uniform bound in Ascher, Braune and Turchet depends on Lang’s conjecture.",
+          "source_statement": "Erdős asks for n points in general position with all distances integral on printed page 43 of his 1983 paper. Section 6 on printed page 172 of his 1987 paper explicitly asks for any n and spells out both incidence conditions. Bloom’s Problem 213 and the pinned Formal Conjectures statement start at four."
+        },
+        "dependencies": "The frozen file imports Mathlib. This is a static review of the frozen statement against Mathlib definitions and the fixed Formal Conjectures declaration. The proof at the Palomar revision addresses size seven. The publication references record the partial results as background and the 2025 Greenfeld, Iliopoulou and Peluse paper as open-as-of evidence.",
+        "domains": "The points are real vectors in Euclidean dimension two. The set contains distinct elements and imposes no lattice or convexity condition. Distance is the metric of the Euclidean space. Sizes are natural numbers and the distance witnesses are integers cast to the reals.",
+        "evidence": {
+          "audit_sha256": "333ef9e5bf7005259422aaaee0fc3eeec555dc89ca086305544c90f55aeee1cb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "715e98070fd3fab4872ef185d9a8df4fcb233b8b77ff1a4f092ae4b23ab4a4be"
+        },
+        "nonvacuity": "A configuration of size four has four triples, one quadruple, and six unordered pairs. An exact reconstruction from Kreisel and Kurz’s first distance matrix checks 21 positive integral distances, 35 noncollinear triples, and 35 nonconcyclic quadruples at size seven.",
+        "preparer": "site-publication-b2f15281c0bc2a4afff4b3c39d892566b5e7efd8",
+        "reviewer": "site-review-svNjcX3SQ2R_IsfildPD823gjIfQx8XDOi7NeGddptM",
+        "source_sha256": "baf459b0c373add37a1177432fa66ad72abaaf4970ed57bf16f765972b01e74a",
+        "target_digest": "2497fc87f4255153fcdea9cb4028a32a42ef40203129b9fc2b1caf08054df37e"
+      },
       "source": {
         "authors": [
           "Paul Erdős"
@@ -34,7 +58,7 @@
         "revision": "b2f15281c0bc2a4afff4b3c39d892566b5e7efd8",
         "sha256": "baf459b0c373add37a1177432fa66ad72abaaf4970ed57bf16f765972b01e74a"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "2497fc87f4255153fcdea9cb4028a32a42ef40203129b9fc2b1caf08054df37e"
     }
   }
