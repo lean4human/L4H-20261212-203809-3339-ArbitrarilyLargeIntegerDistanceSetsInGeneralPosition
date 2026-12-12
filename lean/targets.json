@@ -31,8 +31,8 @@
         "locator": "Combinatorial problems in geometry, printed p. 43 (1983). Explicit arbitrary-cardinality formulation in Some combinatorial and metric problems in geometry, section 6, printed p. 172 (1987).",
         "path": "README.md",
         "prior_credit": "Paul Erdős posed the general question in print and reported that its origin was unknown to him. He credited Heiko Harborth with five points and J. Lagrange with six. Tobias Kreisel and Sascha Kurz constructed seven points. Finn Doolan registered a Lean proof for seven points. Ascher, Braune and Turchet obtained a uniform bound conditional on Lang’s conjecture. Greenfeld, Iliopoulou and Peluse proved an unconditional bound depending on the size of the containing square.",
-        "revision": "79d015c28caa1407c5af98ef2bd6d674b9f32885",
-        "sha256": "c0b86e995273369cfc07125199bd91897d9b2015a470b7596a6906cee693ce8e"
+        "revision": "b2f15281c0bc2a4afff4b3c39d892566b5e7efd8",
+        "sha256": "baf459b0c373add37a1177432fa66ad72abaaf4970ed57bf16f765972b01e74a"
       },
       "state": "preparing",
       "target_digest": "2497fc87f4255153fcdea9cb4028a32a42ef40203129b9fc2b1caf08054df37e"
